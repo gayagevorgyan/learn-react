@@ -1,0 +1,9 @@
+.card-wrapper {
+    height: 150px;
+    width: 80px;
+   img {
+    width: 80px;
+    height: 80px;
+   }
+}
+
