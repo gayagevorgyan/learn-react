@@ -1,0 +1,29 @@
+.myscreen-wrapper {
+    background-image: url("https://img.freepik.com/free-vector/background-realistic-abstract-technology-particle_23-2148431735.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+    background-size: cover;
+    background-position: centers;
+    color: white;
+}
+
+.file-list{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+}
+
+.file{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    img {
+        height: 50px;
+        width: 50px;
+        object-fit: cover;
+        
+    }
+}
+
